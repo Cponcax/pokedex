@@ -111,3 +111,14 @@ A context documentation artifact
 A guide for understanding how prompts, agents, and tools are orchestrated
 
 They do not represent UI or business logic, but rather the thinking and execution structure behind the project.
+
+SCREENSHOTS
+
+<img width="480" height="782" alt="image" src="https://github.com/user-attachments/assets/4b1552fe-d319-46ac-981f-51a8adb7bab2" />
+
+<img width="587" height="749" alt="image" src="https://github.com/user-attachments/assets/91c79952-1d5e-4636-8b05-4a84a89de394" />
+
+<img width="565" height="868" alt="image" src="https://github.com/user-attachments/assets/4c51ab6a-cdaf-40ab-88fc-ce22ae0f6df5" />
+
+
+
