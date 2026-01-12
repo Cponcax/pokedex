@@ -1,0 +1,302 @@
+.container {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.header {
+  position: relative;
+  padding: var(--space-md);
+  padding-bottom: 120px;
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.backButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.pokemonNumber {
+  color: white;
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.pokemonInfo {
+  text-align: center;
+  color: white;
+}
+
+.pokemonName {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  text-transform: capitalize;
+  margin: 0 0 var(--space-md);
+}
+
+.types {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: center;
+}
+
+.type {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  text-transform: capitalize;
+}
+
+.imageContainer {
+  position: absolute;
+  bottom: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.pokemonImage {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.2));
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.content {
+  padding: var(--space-xl);
+  padding-top: 100px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.section {
+  margin-bottom: var(--space-xl);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.sectionIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.physicalInfo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.physicalItem {
+  background: var(--surface);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.physicalLabel {
+  font-size: var(--font-size-xs);
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.physicalValue {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: var(--space-xs);
+}
+
+.statsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.statName {
+  width: 100px;
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
+
+.statBarContainer {
+  flex: 1;
+  height: 8px;
+  background: var(--border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.statBar {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 1s ease;
+}
+
+.statValue {
+  width: 40px;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: right;
+}
+
+.abilitiesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.abilityTag {
+  background: var(--surface);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+  text-transform: capitalize;
+  box-shadow: var(--shadow-sm);
+}
+
+.movesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  max-height: 200px;
+  overflow-y: auto;
+  padding: var(--space-sm);
+}
+
+.moveTag {
+  background: var(--background);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: var(--text-secondary);
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: var(--space-md);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--space-xl);
+  text-align: center;
+}
+
+.errorText {
+  color: #DC2626;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-md);
+}
+
+/* Type-based header colors */
+.bgNormal { background: linear-gradient(135deg, #A8A878, #8a8a5c); }
+.bgFire { background: linear-gradient(135deg, #F08030, #c25e10); }
+.bgWater { background: linear-gradient(135deg, #6890F0, #4a6fc2); }
+.bgElectric { background: linear-gradient(135deg, #F8D030, #c9a820); }
+.bgGrass { background: linear-gradient(135deg, #78C850, #5a9a38); }
+.bgIce { background: linear-gradient(135deg, #98D8D8, #6ab8b8); }
+.bgFighting { background: linear-gradient(135deg, #C03028, #8c1c16); }
+.bgPoison { background: linear-gradient(135deg, #A040A0, #6c2a6c); }
+.bgGround { background: linear-gradient(135deg, #E0C068, #b89c4c); }
+.bgFlying { background: linear-gradient(135deg, #A890F0, #7a62c2); }
+.bgPsychic { background: linear-gradient(135deg, #F85888, #c43060); }
+.bgBug { background: linear-gradient(135deg, #A8B820, #7a8810); }
+.bgRock { background: linear-gradient(135deg, #B8A038, #8a7428); }
+.bgGhost { background: linear-gradient(135deg, #705898, #4a3870); }
+.bgDragon { background: linear-gradient(135deg, #7038F8, #5020c8); }
+.bgDark { background: linear-gradient(135deg, #705848, #4a3a30); }
+.bgSteel { background: linear-gradient(135deg, #B8B8D0, #8a8aa2); }
+.bgFairy { background: linear-gradient(135deg, #EE99AC, #c06b80); }
+
+@media (max-width: 480px) {
+  .pokemonName {
+    font-size: var(--font-size-2xl);
+  }
+
+  .pokemonImage {
+    width: 160px;
+    height: 160px;
+  }
+
+  .content {
+    padding: var(--space-md);
+    padding-top: 80px;
+  }
+
+  .statName {
+    width: 80px;
+    font-size: var(--font-size-xs);
+  }
+}

@@ -1,0 +1,87 @@
+:root {
+  /* Pokemon Type Colors */
+  --type-normal: #A8A878;
+  --type-fire: #F08030;
+  --type-water: #6890F0;
+  --type-electric: #F8D030;
+  --type-grass: #78C850;
+  --type-ice: #98D8D8;
+  --type-fighting: #C03028;
+  --type-poison: #A040A0;
+  --type-ground: #E0C068;
+  --type-flying: #A890F0;
+  --type-psychic: #F85888;
+  --type-bug: #A8B820;
+  --type-rock: #B8A038;
+  --type-ghost: #705898;
+  --type-dragon: #7038F8;
+  --type-dark: #705848;
+  --type-steel: #B8B8D0;
+  --type-fairy: #EE99AC;
+
+  /* Background Colors for Cards */
+  --bg-normal: #A8A87830;
+  --bg-fire: #F0803030;
+  --bg-water: #6890F030;
+  --bg-electric: #F8D03030;
+  --bg-grass: #78C85030;
+  --bg-ice: #98D8D830;
+  --bg-fighting: #C0302830;
+  --bg-poison: #A040A030;
+  --bg-ground: #E0C06830;
+  --bg-flying: #A890F030;
+  --bg-psychic: #F8588830;
+  --bg-bug: #A8B82030;
+  --bg-rock: #B8A03830;
+  --bg-ghost: #70589830;
+  --bg-dragon: #7038F830;
+  --bg-dark: #70584830;
+  --bg-steel: #B8B8D030;
+  --bg-fairy: #EE99AC30;
+
+  /* Main Colors */
+  --primary: #DC0A2D;
+  --primary-dark: #A00020;
+  --secondary: #FFCB05;
+  --background: #F5F5F5;
+  --surface: #FFFFFF;
+  --text-primary: #1D1D1D;
+  --text-secondary: #666666;
+  --text-light: #999999;
+  --border: #E0E0E0;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.15);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Font */
+  --font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 10px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 32px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+}

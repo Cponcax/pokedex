@@ -1,0 +1,130 @@
+.card {
+  position: relative;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-sm);
+  box-shadow: var(--shadow-card);
+  transition: all var(--transition-normal);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.cardInner {
+  position: relative;
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  padding-top: var(--space-xl);
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pokemonNumber {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.imageContainer {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  margin-bottom: var(--space-sm);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform var(--transition-normal);
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.card:hover .image {
+  transform: scale(1.1);
+}
+
+.name {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-transform: capitalize;
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: var(--space-sm);
+}
+
+.types {
+  display: flex;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.type {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  color: white;
+  text-transform: capitalize;
+}
+
+/* Type Colors */
+.normal { background-color: var(--type-normal); }
+.fire { background-color: var(--type-fire); }
+.water { background-color: var(--type-water); }
+.electric { background-color: var(--type-electric); color: var(--text-primary); }
+.grass { background-color: var(--type-grass); }
+.ice { background-color: var(--type-ice); color: var(--text-primary); }
+.fighting { background-color: var(--type-fighting); }
+.poison { background-color: var(--type-poison); }
+.ground { background-color: var(--type-ground); color: var(--text-primary); }
+.flying { background-color: var(--type-flying); }
+.psychic { background-color: var(--type-psychic); }
+.bug { background-color: var(--type-bug); }
+.rock { background-color: var(--type-rock); }
+.ghost { background-color: var(--type-ghost); }
+.dragon { background-color: var(--type-dragon); }
+.dark { background-color: var(--type-dark); }
+.steel { background-color: var(--type-steel); color: var(--text-primary); }
+.fairy { background-color: var(--type-fairy); }
+
+/* Background Colors based on type */
+.bgNormal { background-color: var(--bg-normal); }
+.bgFire { background-color: var(--bg-fire); }
+.bgWater { background-color: var(--bg-water); }
+.bgElectric { background-color: var(--bg-electric); }
+.bgGrass { background-color: var(--bg-grass); }
+.bgIce { background-color: var(--bg-ice); }
+.bgFighting { background-color: var(--bg-fighting); }
+.bgPoison { background-color: var(--bg-poison); }
+.bgGround { background-color: var(--bg-ground); }
+.bgFlying { background-color: var(--bg-flying); }
+.bgPsychic { background-color: var(--bg-psychic); }
+.bgBug { background-color: var(--bg-bug); }
+.bgRock { background-color: var(--bg-rock); }
+.bgGhost { background-color: var(--bg-ghost); }
+.bgDragon { background-color: var(--bg-dragon); }
+.bgDark { background-color: var(--bg-dark); }
+.bgSteel { background-color: var(--bg-steel); }
+.bgFairy { background-color: var(--bg-fairy); }
+
+@media (max-width: 480px) {
+  .imageContainer {
+    width: 72px;
+    height: 72px;
+  }
+
+  .name {
+    font-size: var(--font-size-sm);
+  }
+}
