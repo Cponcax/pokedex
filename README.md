@@ -57,3 +57,57 @@ The frontend will be available at `http://localhost:5173`
 - `search`: Search by name
 - `sort_by`: Field to sort by (id, name)
 - `sort_order`: Order (asc, desc)
+
+
+🧾 Prompt Registry & Context Definition
+Purpose
+
+This section documents the original prompts used to generate and evolve the project in Claude Code.
+These prompts define the context window, agent roles, and architectural decisions.
+
+⚠️ Important
+The prompts below are preserved as-is.
+They must not be edited or translated, as they were used to generate the project and changing them may affect context consistency.
+
+First Prompt — Context Window & Agent Creation
+Original 
+```
+lo que necsito que es que me ayudes a generar la ventana de contexto los crear los sub_agentes para hacer este tarea crearemos un sub agente de Backand que usara ruby on rails como framework y otro agente que de frontend que usara React.js para hacer la parte web el proyecto no es un monolito asi qeu debemos de crear los dos proyectos por separados para el fronend usa npm yt para el banck dockeriza el proyecto tambien uas sqlite como gesto de base de datos ahora tambien necsito un sub agente que se QA para ayduarnos cuando necestimos hacer pruebas tambien necesitamos aun agente que funga como Proyect manager para que tomes esto requirimiento o requirimientos en el futuro y se comunique con los demas agentes mencionados Intena usar para crear contexto think para el analisis y thuink deelply para analisis mas produnfundo tamien necesitamo documentar los roles de los agentes usando agent.md lo i mas importante que es necesitamos llevbar un registsro de cada prompt y de cada cambio hecho con el tema de diseno solocmente tenemos una referencia pero primero crea nada mas los compontenes y luego nos procuopamos por adaptar el diseno pero toma en cuenta que tiene que ser responsive importante no hagas mas de lo que se pide y si agregar cambios pregunta pero el ejericio es este
+```
+
+Second Prompt — Project Initialization
+```
+usando que los que esa la carpeta docs. que son agentes crear el proyecto desde cero ten cuenta que tengo instalado docker y tambien tengo instalado git bancked usa ruby on rails rails-api y para el frontend usa react.js recuerda que este proyecto no es un monilito por lo que necesitamos tener seperado los proyecto tambien un npm para react esto lo puede corre en local no ncesario que crees un container pero el fronted pero si hazlo para el backned
+```
+
+
+Overview
+
+The following diagrams describe the context engineering approach used in this project within Claude Code.
+
+They illustrate how the context window, sub-agents, thinking modes, and tooling layers interact to support an agent-based, non-monolithic development workflow.
+
+What the Diagrams Represent
+1
+<img width="902" height="582" alt="image" src="https://github.com/user-attachments/assets/8942ab26-fd21-4f4c-a7d0-572f8171b5e0" />
+
+2
+<img width="315" height="385" alt="image" src="https://github.com/user-attachments/assets/f38489e2-df46-4f34-b07c-02b84491c279" />
+3
+<img width="577" height="322" alt="image" src="https://github.com/user-attachments/assets/a19a4b3b-f129-4fe4-b689-a78d55ec93d1" />
+
+
+
+
+
+Purpose
+
+These diagrams serve as:
+
+A design reference
+
+A context documentation artifact
+
+A guide for understanding how prompts, agents, and tools are orchestrated
+
+They do not represent UI or business logic, but rather the thinking and execution structure behind the project.
